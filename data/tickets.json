@@ -1,0 +1,26 @@
+{
+  "1441227937113309248": {
+    "userId": "1025014154681139240",
+    "channelId": "1441227937113309248",
+    "productId": "temp_spoofer",
+    "productName": "Temp Spoofer",
+    "claimed": false,
+    "claimedBy": null,
+    "closed": true,
+    "createdAt": 1763685917353,
+    "closedBy": "1025014154681139240",
+    "closedAt": 1763686017719
+  },
+  "1441228393084620940": {
+    "userId": "1025014154681139240",
+    "channelId": "1441228393084620940",
+    "productId": "temp_spoofer",
+    "productName": "Temp Spoofer",
+    "claimed": true,
+    "claimedBy": "1262567817773977621",
+    "closed": true,
+    "createdAt": 1763686026036,
+    "closedBy": "1025014154681139240",
+    "closedAt": 1763686047739
+  }
+}

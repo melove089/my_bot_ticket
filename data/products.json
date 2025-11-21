@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cheat_bo6",
+    "name": "Cheat BO6",
+    "emoji": "🎮",
+    "description": "شيتات Call of Duty: Black Ops 6",
+    "createdAt": 1763685711533
+  },
+  {
+    "id": "cheat_bo7",
+    "name": "Cheat BO7",
+    "emoji": "🎯",
+    "description": "شيتات Call of Duty: Black Ops 7",
+    "createdAt": 1763685711533
+  },
+  {
+    "id": "perm_spoofer",
+    "name": "Perm Spoofer",
+    "emoji": "🛡️",
+    "description": "سبوفر دائم لحماية الحساب",
+    "createdAt": 1763685711533
+  },
+  {
+    "id": "temp_spoofer",
+    "name": "Temp Spoofer",
+    "emoji": "⏰",
+    "description": "سبوفر مؤقت للاستخدام السريع",
+    "createdAt": 1763685711533
+  },
+  {
+    "id": "support",
+    "name": "Support",
+    "emoji": "💬",
+    "description": "دعم فني عام وحل المشاكل",
+    "createdAt": 1763685711533
+  }
+]

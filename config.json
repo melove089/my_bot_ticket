@@ -1,0 +1,14 @@
+{
+  "guildId": "YOUR_GUILD_ID",
+  "ticketCategoryId": "1424166196768669727",
+  "ticketChannelId": "1421614303802556486",
+  "logChannelId": "YOUR_LOG_CHANNEL_ID",
+  "adminRoles": [
+    "1402798254315540570",
+    "1402798252671369226",
+    "1402798220257529998",
+    "1402798222396751983"
+  ],
+  "commandRoles": [],
+  "embedColor": "#0099ff"
+}
